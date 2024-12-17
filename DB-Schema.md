@@ -1,6 +1,9 @@
 Users ⇔ Products: One user can create many products.
+
 Users ⇔ Reviews: One user can write many reviews, tied to specific products.
+
 Users ⇔ Favorites: Many-to-many relationship between users and products (via Favorites).
+
 Users ⇔ Shopping Cart: One user can have many products in their cart.
 
 Users ⇔ Products via Favorites
