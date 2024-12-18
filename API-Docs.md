@@ -654,7 +654,7 @@ json
 
 { "message": "Item removed from cart." }
 
-**3.4. POST /api/checkout – Perform Transaction**
+**3.4. POST /api/cart/checkout – Perform Transaction**
 
 REQ:
 
