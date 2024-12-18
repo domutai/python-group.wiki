@@ -599,8 +599,9 @@ json
 
     "productId": 1,
 
-    "quantity": 2
+    "quantity": 2,
 
+    "userId": 1,
   }
 
 ]
@@ -633,15 +634,11 @@ json
 
 {
 
-  "id": 1,
-
-  "productId": 1,
-
-  "quantity": 2
+  "message": "Item added to cart successfully"
 
 }
 
-**3.3 DELETE /api/cart/:id – Remove Item from Cart**
+**3.3 DELETE /api/cart/<int:cart_item_id> – Remove Item from Cart**
 
 REQ:
 
