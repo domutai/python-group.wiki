@@ -638,7 +638,39 @@ json
 
 }
 
-**3.3 DELETE /api/cart/<int:cart_item_id> – Remove Item from Cart**
+**3.3 PUT /api/cart/int:cart_id - Update Item Quantity 
+REQ:
+
+Headers:
+
+Authorization: Bearer <token>
+
+Body:
+
+json
+
+{
+
+  "quantity": 2
+
+}
+
+RES:
+
+200 
+
+json
+
+{
+    "item": {
+        "id": 10,
+        "productId": 1,
+        "quantity": 1,
+        "userId": 1
+    }
+}
+
+**3.4 DELETE /api/cart/<int:cart_id> – Remove Item from Cart**
 
 REQ:
 
@@ -654,7 +686,7 @@ json
 
 { "message": "Item removed from cart." }
 
-**3.4. POST /api/cart/checkout – Perform Transaction**
+**3.5. POST /api/cart/checkout – Perform Transaction**
 
 REQ:
 
